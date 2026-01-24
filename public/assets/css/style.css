@@ -76,7 +76,7 @@ html, body {
 /* Sign In Button */
 
 .sign-in-btn {
-  background-color: #2D3436;
+  background-color: #6c63ff;;
   color: #fff;
   border: none;
   padding: 0.5rem 1.1rem;
@@ -394,14 +394,24 @@ html, body {
 }
 
 .pricing-header h2 {
-  font-size: 2.5rem;
+  font-family: 'Inter', sans-serif;
+  font-weight: 900;
+  font-size: 64px;
+  line-height: 1;       
+  letter-spacing: -1px;
   margin-bottom: 0.5rem;
 }
 
 .billing {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 48px;
+  letter-spacing: -0.5px;
+
   color: #aaa;
-  font-size: 1.1rem;
 }
+
 
 .billing .active {
   color: #6c63ff;
@@ -412,16 +422,54 @@ html, body {
 .pricing-grid {
   margin-top: 4rem;
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: repeat(3, 370px);
   gap: 2.5rem;
+  justify-content: center;
 }
 
 .price-card {
+  width: 370px;
+  height: 536px;
+
   background: #fff;
   border-radius: 1.5rem;
   padding: 2.5rem 2rem;
-  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
-  text-align: left;
+  
+  box-shadow: none;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.price-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.price-card:nth-child(1) {
+  order: 1;
+}
+
+.price-card.featured {
+  order: 2;
+}
+
+.price-card:nth-child(3) {
+  order: 3;
+}
+
+.price-card:not(.featured):first-child {
+  transform: translateX(-60px);
+}
+
+.price-card:not(.featured):last-child {
+  transform: translateX(60px);
+}
+
+
+
+.price-card button {
+  margin-top: auto;
 }
 
 .price-card h3 {
@@ -449,8 +497,10 @@ html, body {
 }
 
 .price-card.featured {
-  border: 2px solid #6c63ff;
+  border: 2px solid #DEE2E6;
+  box-shadow: 0 25px 50px #E9ECEF;
   transform: translateY(-10px);
+  z-index: 2;
 }
 
 .primary-btn {
@@ -473,7 +523,8 @@ html, body {
 
 @media (min-width: 768px) {
   .pricing-grid {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, 370px);
+    justify-content: center;
     align-items: start;
   }
 }
