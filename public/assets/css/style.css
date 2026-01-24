@@ -2,29 +2,33 @@ html, body {
   overflow-x: hidden;
 }
 
+/* Header Section */
 
-/* Header Base */
 .site-header {
   background-color: #FFFFFF;
   padding: 1rem 1.5rem;
   border-bottom: 1px solid #e0e0e0;
   box-shadow: 0 1px 0 rgba(0, 0, 0, 0.08);
-    position: relative;
+  position: relative;
   z-index: 10;
 }
 
-.header-inner {
+.header-inner,
+.logo,
+.nav-list {
   display: flex;
   align-items: center;
+}
+
+.header-inner {
   justify-content: space-between;
   max-width: 1200px;
   margin: 0 auto;
 }
 
 /* Logo */
+
 .logo {
-  display: flex;
-  align-items: center;
   font-weight: 700;
   font-size: 1.2rem;
 }
@@ -39,15 +43,14 @@ html, body {
 }
 
 /* Navigation */
+
 .main-nav {
   display: none;
 }
 
 .nav-list {
-  display: flex;
   gap: 1.5rem;
   list-style: none;
-  align-items: center;
   padding: 0;
   margin: 0;
 }
@@ -61,18 +64,17 @@ html, body {
 }
 
 .nav-list a:hover {
-  color: #2D3436; 
-  font-weight: 700; 
+  color: #2D3436;
+  font-weight: 700;
 }
 
-
 .nav-list img {
-  width: 6px; 
+  width: 6px;
   height: 6px;
 }
 
-
 /* Sign In Button */
+
 .sign-in-btn {
   background-color: #2D3436;
   color: #fff;
@@ -83,38 +85,44 @@ html, body {
   cursor: pointer;
 }
 
-/* Desktop */
+/* Desktop Nav */
+
 @media (min-width: 768px) {
   .main-nav {
     display: block;
   }
 }
 
+/* Hero Section */
+
 .rectangle-img {
   position: absolute;
-
-  top: 0px;    
-  left: 800px;   
-
+  top: 0px;
+  left: 800px;
   z-index: -1;
   pointer-events: none;
 }
 
-
+.decoration-img {
+  position: absolute;
+  top: 5px;
+  left: 1370px;
+  z-index: 0;
+  pointer-events: none;
+}
 
 .hero {
   padding: 4rem 1.5rem;
+  padding-bottom: 20rem;
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
   gap: 3rem;
   background-color: #FFFFFF;
-  padding-bottom: 20rem;
-    position: relative; /* 기준점 */
+  position: relative;
   z-index: 0;
 }
-
 
 .hero-text,
 .hero-images {
@@ -122,62 +130,56 @@ html, body {
   z-index: 1;
 }
 
-
 .hero-text {
   max-width: 1200px;
 }
 
-.hero-text h1 {
-  font-family: 'Inter', sans-serif;
-  font-weight: 800;
+/* Hero Title */
 
-  font-size: 96px;
-  line-height: 104px;
-
-  letter-spacing: -3px;
-}
-
-
+.hero-text h1,
 .subtitle {
   font-family: 'Inter', sans-serif;
   font-weight: 800;
-
-  font-size: 64px;
-  line-height: 104px;
-
   letter-spacing: -3px;
-
-  padding-bottom: 2rem;
 }
 
+.hero-text h1 {
+  font-size: 96px;
+  line-height: 104px;
+}
+
+.subtitle {
+  font-size: 64px;
+  line-height: 104px;
+  padding-bottom: 2rem;
+}
 
 .highlight {
   color: #ff5c5c;
 }
-
 
 .description {
   margin: 1.5rem 0;
   color: #555;
 }
 
+/* Hero Button */
+
 .hero-btn {
   width: 270px;
   height: 82px;
-
   background: #6c63ff;
   color: #fff;
   border: none;
   border-radius: 999px;
-
   font-size: 1.1rem;
   font-weight: 600;
-
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
+/* Hero Images */
 
 .hero-images {
   position: relative;
@@ -192,6 +194,8 @@ html, body {
   object-fit: cover;
   border-radius: 1rem;
 }
+
+/* Image Positions */
 
 .img1 {
   top: 118px;
@@ -237,26 +241,35 @@ html, body {
 
 .img7 {
   top: 410px;
-  left:935px;
+  left: 935px;
   width: 170px;
   height: 222px;
 }
 
-.hero-img-text {
+/* Hero Image Text */
+
+.hero-img-text,
+.hero-img45-text {
   font-family: 'Inter', sans-serif;
   font-weight: 400;
-
   font-size: 18px;
   line-height: 32px;
-
   letter-spacing: 0px;
   color: #2d3436;
+  text-align: left;
+}
 
+.hero-img-text {
   margin-left: -65px;
   width: 270px;
-
   margin-bottom: 1rem;
-  text-align: left;
+}
+
+.hero-img45-text {
+  margin-top: -40px;
+  margin-left: 735px;
+  width: 370px;
+  margin-bottom: 1rem;
 }
 
 .hero-btn-under-img {
@@ -264,26 +277,7 @@ html, body {
   margin-left: -65px;
 }
 
-.hero-img45-text {
-    margin-top: -40px;
-  margin-left: 735px;
-  width: 370px;
-  margin-bottom: 1rem;
-
-  font-family: 'Inter', sans-serif;
-  font-weight: 400;
-
-  font-size: 18px;
-  line-height: 32px;
-
-  letter-spacing: 0px;
-  color: #2d3436;
-
-  text-align: left;
-}
-
-
-
+/* Desktop Hero */
 
 @media (min-width: 768px) {
   .hero {
@@ -296,6 +290,8 @@ html, body {
     grid-auto-rows: 120px;
   }
 }
+
+/* Features Section */
 
 .features {
   padding: 4rem 1.5rem;
@@ -336,7 +332,6 @@ html, body {
   margin-top: auto;
 }
 
-
 .feature-card h3 {
   margin: 1rem 0 0.5rem;
 }
@@ -344,7 +339,10 @@ html, body {
 .feature-card p {
   color: #666;
   line-height: 1.5;
+  padding-bottom: 2rem;
 }
+
+/* Icons */
 
 .icon {
   width: 60px;
@@ -368,6 +366,8 @@ html, body {
 .icon.purple { background: #8b5cf6; }
 .icon.green { background: #10b981; }
 
+/* Buttons */
+
 .outline-btn {
   margin-top: 1.5rem;
   background: transparent;
@@ -382,6 +382,10 @@ html, body {
     grid-template-columns: repeat(4, 1fr);
   }
 }
+
+/* ===============================
+   Pricing
+================================ */
 
 .pricing {
   padding: 5rem 1.5rem;
@@ -473,6 +477,8 @@ html, body {
     align-items: start;
   }
 }
+
+/* Footer Section */
 
 .site-footer {
   background: #fff;
@@ -585,5 +591,3 @@ html, body {
   object-fit: cover;
   display: block;
 }
-
-
