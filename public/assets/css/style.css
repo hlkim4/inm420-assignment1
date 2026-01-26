@@ -435,9 +435,9 @@ body {
 
 .features-grid {
   display: grid;
-  grid-template-columns: 1fr;
-  gap: 2.5rem;
-  padding: 0 8rem;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  padding: 0 1.5rem;
 }
 
 /* Feature Card */
@@ -538,6 +538,8 @@ body {
 @media (min-width: 768px) {
   .features-grid {
     grid-template-columns: repeat(4, 1fr);
+    gap: 2.5rem;
+    padding: 0 8rem;
   }
 }
 
@@ -970,17 +972,42 @@ body {
   box-sizing: border-box;
 }
 
+.input-user {
+  padding-left: 1rem;
+  padding-right: 3rem; /* 오른쪽 아이콘 공간 */
+
+  background-image: url("/assets/images/icon-user.png");
+  background-repeat: no-repeat;
+  background-position: calc(100% - 1rem) center;
+  background-size: 20px;
+}
+
+.input-email {
+  padding-left: 1rem;
+  padding-right: 3rem;
+
+  background-image: url("/assets/images/icon-mail.png");
+  background-repeat: no-repeat;
+  background-position: calc(100% - 1rem) center;
+  background-size: 20px;
+}
+
+
 /* Message Input */
 
 .message-input {
   width: 370px;
   height: 80px;
 
-  padding: 14px 24px;
+  padding: 14px 3rem 14px 24px;
   border: none;
   border-radius: 999px;
 
-  background: #f2f2f2;
+  background-color: #f2f2f2;
+  background-image: url("/assets/images/icon-edit.png");
+  background-repeat: no-repeat;
+  background-position: calc(100% - 1.25rem) center;
+  background-size: 20px;
 
   font-family: 'Inter', sans-serif;
   font-size: 16px;
@@ -1052,7 +1079,7 @@ body {
     padding: 0.8rem 1rem;
     border: none;
     border-radius: 0.8rem;
-    background: #f2f2f2;
+    background-color: #f2f2f2;
   }
 }
 
