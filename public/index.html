@@ -6,15 +6,21 @@
   <title>Document</title>
 
   <!-- Reset CSS -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reset-css@3.0.0/reset.min.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/reset-css@3.0.0/reset.min.css"
+  />
 
-  <!-- Custom stylesheet -->
+  <!-- Custom CSS -->
   <link rel="stylesheet" href="/assets/css/style.css" />
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap"
+    rel="stylesheet"
+  />
 </head>
 
 <body>
@@ -31,11 +37,11 @@
       <nav class="main-nav">
         <ul class="nav-list">
           <li><a href="#">How it works</a></li>
-          <img src="/assets/images/title-circle.png" alt="Layout icon" />
+          <li><img src="/assets/images/title-circle.png" alt="" /></li>
           <li><a href="#">Who we are</a></li>
-          <img src="/assets/images/title-circle.png" alt="Layout icon" />
+          <li><img src="/assets/images/title-circle.png" alt="" /></li>
           <li><a href="#">What we do</a></li>
-          <img src="/assets/images/title-circle.png" alt="Layout icon" />
+          <li><img src="/assets/images/title-circle.png" alt="" /></li>
           <li><a href="#">Contact us</a></li>
         </ul>
       </nav>
@@ -44,11 +50,9 @@
     </div>
   </header>
 
-  <!-- Main -->
   <main>
     <!-- Hero -->
     <section class="hero">
-      <!-- Title -->
       <div class="hero-text">
         <h1>
           Combine <span class="highlight">fine</span> images
@@ -56,38 +60,45 @@
         <p class="subtitle">To represent a product</p>
       </div>
 
-      <img src="/assets/images/rectangle.png" alt="Rectangle decoration" class="rectangle-img" />
-      <img src="/assets/images/Dots.png" alt="Dots decoration" class="decoration-img" />
+      <img
+        src="/assets/images/rectangle.png"
+        alt="Rectangle decoration"
+        class="rectangle-img"
+      />
+      <img
+        src="/assets/images/Dots.png"
+        alt="Dots decoration"
+        class="decoration-img"
+      />
 
-      <!-- Image -->
       <div class="hero-images">
-        <p class="hero-img-text hero-body-text">
+        <p class="hero-body-text hero-img-text">
           Use mixed grid with imagery, replace with your own photos
           and descriptions
         </p>
 
-        <p class="hero-img45-text hero-body-text">
+        <p class="hero-body-text hero-img45-text">
           This is multipurpose grid, it fits for portfolio,
           services or agency web site
         </p>
 
-        <img class="hero-img img1" src="/assets/images/img 1.png" alt="Example Image 1" />
-        
+        <img class="hero-img img1" src="/assets/images/img 1.png" alt="Image 1" />
+
         <div class="img2-wrapper">
-          <img class="hero-img img2" src="/assets/images/img 2.png" alt="Example Image 2" />
+          <img class="hero-img img2" src="/assets/images/img 2.png" alt="Image 2" />
           <div class="img2-text">Consider it done!</div>
         </div>
 
-        <img class="hero-img img3" src="/assets/images/img 3.png" alt="Example Image 3" />
-        <img class="hero-img img4" src="/assets/images/img 4.png" alt="Example Image 4" />
-        <img class="hero-img img5" src="/assets/images/img 5.png" alt="Example Image 5" />
+        <img class="hero-img img3" src="/assets/images/img 3.png" alt="Image 3" />
+        <img class="hero-img img4" src="/assets/images/img 4.png" alt="Image 4" />
+        <img class="hero-img img5" src="/assets/images/img 5.png" alt="Image 5" />
 
         <div class="img6-wrapper">
-          <img class="hero-img img6" src="/assets/images/img 6.png" alt="Example Image 6" />
+          <img class="hero-img img6" src="/assets/images/img 6.png" alt="Image 6" />
           <div class="img6-text">See my goal?</div>
         </div>
 
-        <img class="hero-img img7" src="/assets/images/img 7.png" alt="Example Image 7" />
+        <img class="hero-img img7" src="/assets/images/img 7.png" alt="Image 7" />
 
         <button class="hero-btn hero-btn-under-img">
           Learn more
@@ -264,16 +275,48 @@
           <form class="contact-form">
             <input type="text" placeholder="Your name" />
             <input type="email" placeholder="E-mail" />
-            <textarea placeholder="Leave your message"></textarea>
-            <button type="submit">Send</button>
+
+            <div class="message-row">
+              <input
+                type="text"
+                class="message-input"
+                placeholder="Leave your message"
+              />
+              <button type="submit">Send</button>
+            </div>
           </form>
         </div>
       </div>
 
       <div class="footer-wave">
-        <img src="/assets/images/Wave.png" />
+        <img src="/assets/images/Wave.png" alt="Wave decoration" />
       </div>
     </footer>
+
+    <!-- Mobile Footer -->
+    <div class="mobile-footer">
+      <p class="mobile-footer-copy">
+        Copyright © 2018 · Your Company<br />
+        All rights reserved
+      </p>
+
+      <p class="mobile-footer-meta">
+        Made in <a href="#">Setproduct.com</a><br />
+        One man digital agency
+      </p>
+
+      <p class="mobile-footer-email">
+        <a href="mailto:hello@setproduct.com">hello@setproduct.com</a>
+      </p>
+
+      <div class="mobile-footer-social">
+        <a href="#" aria-label="Facebook">f</a>
+        <a href="#" aria-label="LinkedIn">in</a>
+        <a href="#" aria-label="Hashtag">#</a>
+        <a href="#" aria-label="Twitter">t</a>
+        <a href="#" aria-label="YouTube">▶</a>
+      </div>
+    </div>
   </main>
 </body>
 </html>
